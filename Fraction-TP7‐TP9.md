@@ -15,7 +15,7 @@ Code coverage : Analyse réalisée via PyCharm Pro.
 
 Lien vers le rapport de couverture : 
 
-![Validation Coverage](https://github.com/user-attachments/assets/10ff8f1c-1b34-43fc-ba3b-7a45d3c6423a)
+![Capture d’écran 2024-12-03 111713](https://github.com/user-attachments/assets/fbe01766-8d63-4999-932d-6c09cd974a09)
 
 
 Vidéo d’exécution des tests : Lien vers la vidéo.
