@@ -8,11 +8,15 @@ Objectifs principaux : Création d’une classe pour représenter et manipuler d
 # TP9 - Validation
 Tests unitaires : Création de tests couvrant le constructeur, __str__, les opérations mathématiques, et les méthodes analytiques.
 
-Lien vers le tableau Excel des tests : Tableau des tests.
+Lien vers le tableau Excel des tests : [Fraction.test.unitaire.xlsx](https://github.com/user-attachments/files/17990851/Fraction.test.unitaire.xlsx)
+
 
 Code coverage : Analyse réalisée via PyCharm Pro.
 
-Lien vers le rapport de couverture : Code Coverage.
+Lien vers le rapport de couverture : 
+
+![Validation Coverage](https://github.com/user-attachments/assets/10ff8f1c-1b34-43fc-ba3b-7a45d3c6423a)
+
 
 Vidéo d’exécution des tests : Lien vers la vidéo.
 
