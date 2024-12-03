@@ -22,3 +22,6 @@ Vidéo d’exécution des tests : Lien vers la vidéo.
 
 # Conclusion
 La classe Fraction a été entièrement spécifiée, implémentée et validée conformément aux consignes des TP7 et TP9.
+
+
+Ps : j'ai utilisé ChatGPT pour corriger mes fautes orthographe, pour m'aider à faire les tests unitaires et pour la structure du wiki
