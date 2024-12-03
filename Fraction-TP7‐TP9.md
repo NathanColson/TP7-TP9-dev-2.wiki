@@ -13,7 +13,7 @@ Lien vers le tableau Excel des tests : [Fraction.test.unitaire.xlsx](https://git
 
 Code coverage : Analyse réalisée via PyCharm Pro.
 
-Lien vers le rapport de couverture : 
+Lien vers le rapport du coverage : 
 
 ![Capture d’écran 2024-12-03 111713](https://github.com/user-attachments/assets/fbe01766-8d63-4999-932d-6c09cd974a09)
 
