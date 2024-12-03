@@ -18,7 +18,7 @@ Lien vers le rapport de couverture :
 ![Capture d’écran 2024-12-03 111713](https://github.com/user-attachments/assets/fbe01766-8d63-4999-932d-6c09cd974a09)
 
 
-Vidéo d’exécution des tests : Lien vers la vidéo.
+Vidéo d’exécution des tests : https://youtu.be/62Thnquv4x0
 
 # Conclusion
 La classe Fraction a été entièrement spécifiée, implémentée et validée conformément aux consignes des TP7 et TP9.
