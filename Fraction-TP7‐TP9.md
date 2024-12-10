@@ -56,6 +56,8 @@ Couverture des tests : Analyse réalisée avec PyCharm Pro, indiquant une couver
 
 Etat du coverage : 
 
+![Nouveau Coverage](https://github.com/user-attachments/assets/8c0fe16c-16ed-49f9-809d-b7367469dccf)
+
 
 Lien vers les tests :
 [Fraction Test Unitaire - Final.xlsx](https://github.com/user-attachments/files/18065227/Fraction.test.unitaire.Final.xlsx)
