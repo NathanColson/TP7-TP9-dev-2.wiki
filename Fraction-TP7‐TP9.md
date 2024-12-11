@@ -56,7 +56,7 @@ Couverture des tests : Analyse réalisée avec PyCharm Pro, indiquant une couver
 
 Etat du coverage : 
 
-![Nouveau Coverage](https://github.com/user-attachments/assets/8c0fe16c-16ed-49f9-809d-b7367469dccf)
+![Encore](https://github.com/user-attachments/assets/4248f7a5-cd22-4ab9-9a05-ae27cea24503)
 
 
 Lien vers les tests :
