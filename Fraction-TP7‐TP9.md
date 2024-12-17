@@ -1,5 +1,8 @@
 # Projet : Classe Fraction
 
+## Vidéo sur les derniers commentaires fait en classe : https://youtu.be/gTtrS7Itaeo
+
+
 Ce projet documente le développement complet de la classe Fraction, incluant sa spécification, son implémentation, et sa validation par des tests unitaires. Réalisé dans le cadre des TP7 et TP9, ce projet met l'accent sur la robustesse du code, la gestion des cas limites, et une couverture exhaustive des fonctionnalités spécifiées.
 
 ## TP7 - Spécifications et Implémentation
